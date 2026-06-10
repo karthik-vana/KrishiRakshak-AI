@@ -1,0 +1,21 @@
+<script>
+  window.wxOConfiguration = {
+    orchestrationID: "55030e2f96654b209c8db375514e7d68_92f19947-6596-4b8d-9368-e0a27da24e40",
+    hostURL: "https://us-south.watson-orchestrate.cloud.ibm.com",
+    rootElementID: "root",
+    deploymentPlatform: "ibmcloud",
+    crn: "crn:v1:bluemix:public:watsonx-orchestrate:us-south:a/55030e2f96654b209c8db375514e7d68:92f19947-6596-4b8d-9368-e0a27da24e40::",
+    chatOptions: {
+        agentId: "9939021e-aa33-4d60-897d-a17ddd8eb607", 
+        agentEnvironmentId: "551cf07f-6ad0-4024-b8ca-479584ac470a",
+    }
+  };
+  setTimeout(function () {
+    const script = document.createElement('script');
+    script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
+    script.addEventListener('load', function () {
+        wxoLoader.init();
+    });
+    document.head.appendChild(script);
+  }, 0);                     
+</script>
